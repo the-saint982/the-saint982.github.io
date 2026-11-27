@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Editor de niveles PvZ2",
+  "short_name": "Niveles PvZ2",
+  "description": "Editor de niveles en JSON para Plants vs. Zombies 2, con formularios y validación.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1a1c1f",
+  "theme_color": "#1a1c1f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
